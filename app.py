@@ -168,6 +168,7 @@ def get_all_borrow_records():
     '''
     df = pd.read_sql_query(query, conn)
     conn.close()
+    df = df.fillna('')
     return df
 
 def filter_borrow_records(status_filter):
