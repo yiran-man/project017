@@ -420,7 +420,7 @@ def borrow_management_page():
             html += f'<td style="padding: 8px;">{row["borrower_name"]}</td>'
             html += f'<td style="padding: 8px;">{row["borrow_date"]}</td>'
             html += f'<td style="padding: 8px;">{row["due_date"]}</td>'
-            html += f'<td style="padding: 8px;">{row["return_date"] if row["return_date"] else "-"}</td>'
+            html += f'<td style="padding: 8px;">{row["return_date"] if row["return_date"] else ""}</td>'
             html += f'<td style="padding: 8px; font-weight: bold;">{status_text}</td>'
             html += '</tr>'
         html += '</table>'
